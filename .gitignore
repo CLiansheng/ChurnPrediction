@@ -1,0 +1,29 @@
+# Python缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+churn/
+
+# IDE配置
+.vscode/
+.idea/
+
+# 原始数据集
+data/
+*.csv
+!results/*.csv
+
+# 模型权重
+checkpoints/
+*.joblib
+*.pkl
+
+# 临时文件
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
